@@ -13,21 +13,29 @@
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-  <header>
-    <div class="container">
-      <a class="site-title" href="../index.html">직장인 생활노트</a>
-      <p class="site-desc">헷갈리는 연말정산, 세금, 지원금, 생활 행정을 쉽게 정리합니다.</p>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-title" href="../index.html">
+        <span class="brand-mark">노</span>
+        <span>직장인 생활노트</span>
+      </a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="../index.html">글 목록</a>
+        <a href="../about">소개</a>
+      </nav>
     </div>
   </header>
   <main class="container">
     <a class="back-link" href="../index.html">← 전체 글 목록</a>
-<article>
-  <h1>2027년 4대보험료율 총정리 (월급 300만원 실부담액·확정 여부까지)</h1>
-  <div class="meta">
-    <time datetime="2026-12-23">2026-12-23</time>
-    <span class="tag">#2027년4대보험</span><span class="tag">#국민연금10%</span><span class="tag">#건강보험료율</span><span class="tag">#장기요양보험료율</span><span class="tag">#고용보험료율</span>
-  </div>
-  <p>&quot;건강보험료는 동결됐다는데, 그럼 내 월급에서 빠져나가는 돈은 그대로인가요?&quot; 결론부터 말하면 <strong>아닙니다.</strong> 건강보험은 동결이지만 <strong>국민연금과 장기요양보험이 오르기 때문</strong>입니다. 이 글은 2026년 12월 23일 기준 <strong>확정된 숫자와 아직 확정 전인 숫자</strong>를 딱 나눠서, 처음 보는 분도 이해하기 쉽게 정리했습니다.</p>
+<div class="article-wrap">
+  <article>
+    <div class="article-cat"><span class="cat-badge">4대보험·임금</span></div>
+    <h1>2027년 4대보험료율 총정리 (월급 300만원 실부담액·확정 여부까지)</h1>
+    <div class="meta">
+      <time datetime="2026-12-23">2026-12-23</time>
+      <span class="tag">#2027년4대보험</span><span class="tag">#국민연금10%</span><span class="tag">#건강보험료율</span><span class="tag">#장기요양보험료율</span><span class="tag">#고용보험료율</span>
+    </div>
+    <p>&quot;건강보험료는 동결됐다는데, 그럼 내 월급에서 빠져나가는 돈은 그대로인가요?&quot; 결론부터 말하면 <strong>아닙니다.</strong> 건강보험은 동결이지만 <strong>국민연금과 장기요양보험이 오르기 때문</strong>입니다. 이 글은 2026년 12월 23일 기준 <strong>확정된 숫자와 아직 확정 전인 숫자</strong>를 딱 나눠서, 처음 보는 분도 이해하기 쉽게 정리했습니다.</p>
 <h2>1. 한눈에 보는 2027년 4대보험료율표</h2>
 <div class="table-wrap"><table><thead><tr><th>보험</th><th>2026년</th><th>2027년</th><th>누가 내나</th><th>2026.12.23 기준 상태</th></tr></thead><tbody><tr><td>국민연금</td><td>9.5%</td><td><strong>10.0%</strong></td><td>근로자 5.0% · 회사 5.0%</td><td>확정 (국민연금법 부칙)</td></tr><tr><td>건강보험</td><td>7.19%</td><td><strong>7.19% (동결)</strong></td><td>근로자 3.595% · 회사 3.595%</td><td>확정 (건정심 9/8 의결)</td></tr><tr><td>장기요양보험</td><td>소득 대비 0.9448% (건보료의 13.14%)</td><td><strong>소득 대비 0.9994% (건보료의 13.90%)</strong></td><td>근로자 · 회사 절반씩</td><td>국무회의 의결 (12/22)</td></tr><tr><td>고용보험 (실업급여)</td><td>1.8%</td><td>현행 <strong>1.8%</strong> (개정안 2.0%)</td><td>근로자 0.9% · 회사 0.9% (개정안 각 1.0%)</td><td>2.0%안은 공포 전</td></tr><tr><td>산재보험</td><td>업종별</td><td>고시 전</td><td><strong>회사 100% 부담</strong></td><td>행정예고 단계 (12/18)</td></tr></tbody></table></div>
 <p>※ <strong>쉽게 알기</strong>: 뉴스에서 &quot;국민연금 10%&quot;라고 하면 근로자가 10%를 다 내는 게 아니라 <strong>회사와 절반씩 나눠 내서 내 월급에서 빠지는 건 5.0%</strong>입니다. 건강보험·고용보험(실업급여)도 똑같이 절반씩 냅니다. ※ <strong>장기요양보험이란?</strong> 다섯 번째 보험이 아니라 건강보험료에 일정 비율을 곱해 <strong>건강보험과 같이 걷는 보험료</strong>입니다. 급여명세서에서도 건강보험 밑에 따로 찍힙니다.</p>
@@ -42,12 +50,29 @@
 <h2>5. 참고 출처 (공식 원문)</h2>
 <ul><li><a href="https://www.korea.kr/briefing/policyBriefingView.do?newsId=156780681" target="_blank" rel="noopener">보건복지부 제15차 건강보험정책심의위원회 결과 브리핑 (2026.09.08, 대한민국 정책브리핑)</a></li><li><a href="https://mohw.go.kr/gallery.es?act=view&amp;bid=0003&amp;list_no=380402&amp;mid=a10605040000" target="_blank" rel="noopener">보건복지부 「건강보험 보장 수준 높아진다 · 2027년도 건강보험료율 7.19% 유지」 (2026.09.08)</a></li><li><a href="https://www.mohw.go.kr/gallery.es?act=view&amp;bid=0003&amp;list_no=380579&amp;mid=a10607030000" target="_blank" rel="noopener">보건복지부 2026년 제5차 장기요양위원회 개최 (2026.10.30)</a></li><li><a href="https://www.yna.co.kr/view/AKR20261221138500530?section=society%2Fwelfare-labor" target="_blank" rel="noopener">연합뉴스 「내년 장기요양보험료 세대당 월평균 1천100원↑…국무회의 의결」 (2026.12.22)</a></li></ul>
 <blockquote>※ 본 글은 2026년 12월 23일 기준 공식 공개 자료를 토대로 작성했습니다. 실제 개인별 공제액은 비과세 수당, 상·하한액, 정산·단수 처리 기준에 따라 조금씩 다를 수 있으며, 고용보험·산재보험 최종 확정 고시는 2027년 1월 급여명세서 및 국가법령정보센터에서 확인하세요.</blockquote>
-</article>
+  </article>
+</div>
+<section class="related-section">
+  <h3>함께 보면 좋은 글</h3>
+  <div class="related-grid"><a class="related-card" href="../articles/minimum-wage-2027">
+  <span class="cat-badge">4대보험·임금</span>
+  <div class="related-card-title">2027년 최저임금 10,700원 총정리 (일급·월급 2,236,300원·주휴수당 계산법)</div>
+</a><a class="related-card" href="../articles/yearend-tax-schedule-2026">
+  <span class="cat-badge">연말정산</span>
+  <div class="related-card-title">2026년 귀속 연말정산 간소화 일정·자료 총정리 (초보자용 체크리스트)</div>
+</a><a class="related-card" href="../articles/rent-tax-credit-2026-2027">
+  <span class="cat-badge">연말정산</span>
+  <div class="related-card-title">월세 1,400만원 세액공제, 이번 2027년 1월 연말정산에 바로 되나요?</div>
+</a></div>
+</section>
   </main>
   <footer>
     <div class="container">
       <p>© 2026 직장인 생활노트 · 본 사이트의 정보는 공개 안내 기준이며 실제 신고·신청 전 공식 기관 안내를 확인하세요.</p>
-      <p style="margin-top:8px;"><a href="../about">소개</a> · <a href="../privacy">개인정보처리방침</a></p>
+      <div class="footer-links">
+        <a href="../about">소개</a>
+        <a href="../privacy">개인정보처리방침</a>
+      </div>
     </div>
   </footer>
 </body>

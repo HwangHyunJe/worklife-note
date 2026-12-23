@@ -4,63 +4,134 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>직장인 생활노트</title>
-  <meta name="description" content="헷갈리는 연말정산, 세금, 지원금, 생활 행정을 쉽게 정리합니다.">
+  <meta name="description" content="헷갈리는 연말정산, 세금, 4대보험, 최저임금, 생활 행정을 공식 원문 기준으로 쉽게 정리합니다.">
   <meta property="og:title" content="직장인 생활노트">
-  <meta property="og:description" content="헷갈리는 연말정산, 세금, 지원금, 생활 행정을 쉽게 정리합니다.">
+  <meta property="og:description" content="헷갈리는 연말정산, 세금, 4대보험, 최저임금, 생활 행정을 공식 원문 기준으로 쉽게 정리합니다.">
   <meta property="og:type" content="article">
   <meta name="naver-site-verification" content="1ca8b67daca3d30874d33822190ec23620c04668" />
   <link rel="canonical" href="https://worklife-note.sak11335.workers.dev/">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <div class="container">
-      <a class="site-title" href="index.html">직장인 생활노트</a>
-      <p class="site-desc">헷갈리는 연말정산, 세금, 지원금, 생활 행정을 쉽게 정리합니다.</p>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-title" href="./">
+        <span class="brand-mark">노</span>
+        <span>직장인 생활노트</span>
+      </a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="./">글 목록</a>
+        <a href="about">소개</a>
+      </nav>
     </div>
   </header>
   <main class="container">
-    <ul class="post-list"><li class="post-card">
+    <section class="hero">
+  <span class="hero-badge">공식 원문 교차 검증</span>
+  <h1>복잡한 직장·생활 정보,<br>한눈에 쉽게 정리합니다.</h1>
+  <p>헷갈리는 연말정산, 세금, 4대보험, 최저임금, 생활 행정을 공식 원문 기준으로 쉽게 정리합니다.</p>
+  <div class="hero-stats">
+    <span class="stat-pill">검증된 글 5편</span>
+    <span class="stat-pill">2026·2027 최신 기준</span>
+    <span class="stat-pill">공식 출처 링크 수록</span>
+  </div>
+</section>
+
+<section class="toolbar" aria-label="검색 및 카테고리 필터">
+  <div class="search-row">
+    <input id="searchInput" class="search-input" type="search" placeholder="예: 연말정산, 국민연금, 최저임금, 월세" aria-label="글 검색">
+  </div>
+  <div class="filter-pills" id="filterPills">
+    <button class="filter-btn active" type="button" data-cat="전체">전체</button><button class="filter-btn" type="button" data-cat="연말정산">연말정산</button><button class="filter-btn" type="button" data-cat="4대보험·임금">4대보험·임금</button>
+  </div>
+</section>
+
+<p class="result-count" id="resultCount">총 5개의 글</p>
+<ul class="post-list" id="postList"><li class="post-card" data-cat="연말정산" data-search="2026년 귀속 연말정산 간소화 일정·자료 총정리 (초보자용 체크리스트) 간소화·일괄제공 뜻부터 2027년 1월 공식 일정, 홈택스에서 실제로 조회되는 46종 대표 자료 항목, 안 뜨는 서류 챙기는 법과 국세청 공식 출처까지 쉽게 정리했습니다. 연말정산 연말정산 2026귀속연말정산 연말정산간소화 일괄제공서비스 직장인연말정산">
+  <div class="post-card-top">
+    <span class="cat-badge">연말정산</span>
+    <time class="meta" datetime="2026-12-23">2026-12-23</time>
+  </div>
   <h2><a href="articles/yearend-tax-schedule-2026">2026년 귀속 연말정산 간소화 일정·자료 총정리 (초보자용 체크리스트)</a></h2>
   <p>간소화·일괄제공 뜻부터 2027년 1월 공식 일정, 홈택스에서 실제로 조회되는 46종 대표 자료 항목, 안 뜨는 서류 챙기는 법과 국세청 공식 출처까지 쉽게 정리했습니다.</p>
-  <div class="meta">
-    <time datetime="2026-12-23">2026-12-23</time>
-    <span class="tag">#연말정산</span><span class="tag">#2026귀속연말정산</span><span class="tag">#연말정산간소화</span>
+  <div class="meta"><span class="tag">#연말정산</span><span class="tag">#2026귀속연말정산</span><span class="tag">#연말정산간소화</span></div>
+</li><li class="post-card" data-cat="4대보험·임금" data-search="2027년 4대보험료율 총정리 (월급 300만원 실부담액·확정 여부까지) 2027년 국민연금(10.0%)·건강보험(7.19%)·장기요양(0.9994%)·고용보험(현행 1.8% vs 인상안 2.0%)의 확정 여부와 월급 300만 원 기준 실제 공제액 변화를 쉽게 정리했습니다. 4대보험·임금 2027년4대보험 국민연금10% 건강보험료율 장기요양보험료율 고용보험료율">
+  <div class="post-card-top">
+    <span class="cat-badge">4대보험·임금</span>
+    <time class="meta" datetime="2026-12-23">2026-12-23</time>
   </div>
-</li><li class="post-card">
   <h2><a href="articles/social-insurance-rates-2027">2027년 4대보험료율 총정리 (월급 300만원 실부담액·확정 여부까지)</a></h2>
   <p>2027년 국민연금(10.0%)·건강보험(7.19%)·장기요양(0.9994%)·고용보험(현행 1.8% vs 인상안 2.0%)의 확정 여부와 월급 300만 원 기준 실제 공제액 변화를 쉽게 정리했습니다.</p>
-  <div class="meta">
-    <time datetime="2026-12-23">2026-12-23</time>
-    <span class="tag">#2027년4대보험</span><span class="tag">#국민연금10%</span><span class="tag">#건강보험료율</span>
+  <div class="meta"><span class="tag">#2027년4대보험</span><span class="tag">#국민연금10%</span><span class="tag">#건강보험료율</span></div>
+</li><li class="post-card" data-cat="연말정산" data-search="월세 1,400만원 세액공제, 이번 2027년 1월 연말정산에 바로 되나요? 2026년 귀속(2027년 1월 정산)과 2027년 귀속(2028년 1월 정산) 월세 세액공제 한도·조건 차이와 필수 체크사항을 정리했습니다. 연말정산 연말정산 월세세액공제 2026귀속연말정산 월세1400만원 직장인연말정산">
+  <div class="post-card-top">
+    <span class="cat-badge">연말정산</span>
+    <time class="meta" datetime="2026-12-23">2026-12-23</time>
   </div>
-</li><li class="post-card">
   <h2><a href="articles/rent-tax-credit-2026-2027">월세 1,400만원 세액공제, 이번 2027년 1월 연말정산에 바로 되나요?</a></h2>
   <p>2026년 귀속(2027년 1월 정산)과 2027년 귀속(2028년 1월 정산) 월세 세액공제 한도·조건 차이와 필수 체크사항을 정리했습니다.</p>
-  <div class="meta">
-    <time datetime="2026-12-23">2026-12-23</time>
-    <span class="tag">#연말정산</span><span class="tag">#월세세액공제</span><span class="tag">#2026귀속연말정산</span>
+  <div class="meta"><span class="tag">#연말정산</span><span class="tag">#월세세액공제</span><span class="tag">#2026귀속연말정산</span></div>
+</li><li class="post-card" data-cat="4대보험·임금" data-search="2027년 최저임금 10,700원 총정리 (일급·월급 2,236,300원·주휴수당 계산법) 2027년 적용 최저임금 시급 10,700원(+3.7%), 일급 85,600원, 월 환산액 2,236,300원(209시간 기준)과 연도별 비교표, 주휴수당 포함 시급 계산법을 쉽게 정리했습니다. 4대보험·임금 2027년최저임금 최저임금월급 10700원 주휴수당계산 최저임금고시">
+  <div class="post-card-top">
+    <span class="cat-badge">4대보험·임금</span>
+    <time class="meta" datetime="2026-12-23">2026-12-23</time>
   </div>
-</li><li class="post-card">
   <h2><a href="articles/minimum-wage-2027">2027년 최저임금 10,700원 총정리 (일급·월급 2,236,300원·주휴수당 계산법)</a></h2>
   <p>2027년 적용 최저임금 시급 10,700원(+3.7%), 일급 85,600원, 월 환산액 2,236,300원(209시간 기준)과 연도별 비교표, 주휴수당 포함 시급 계산법을 쉽게 정리했습니다.</p>
-  <div class="meta">
-    <time datetime="2026-12-23">2026-12-23</time>
-    <span class="tag">#2027년최저임금</span><span class="tag">#최저임금월급</span><span class="tag">#10700원</span>
+  <div class="meta"><span class="tag">#2027년최저임금</span><span class="tag">#최저임금월급</span><span class="tag">#10700원</span></div>
+</li><li class="post-card" data-cat="연말정산" data-search="부양가족 소득기준 총정리 (2026년 100만원 vs 2027년 300만원, 공포 원문 기준) 2026년 12월 22일 공포된 개정 소득세법(법률 제22151호) 기준으로 부양가족 기본공제 소득기준 100만원(총급여 500만원) vs 300만원(총급여 750만원) 적용 시점과 홈택스 확인법을 쉽게 정리했습니다. 연말정산 부양가족소득기준 기본공제300만원 총급여750만원 연말정산부양가족 소득세법개정">
+  <div class="post-card-top">
+    <span class="cat-badge">연말정산</span>
+    <time class="meta" datetime="2026-12-23">2026-12-23</time>
   </div>
-</li><li class="post-card">
   <h2><a href="articles/dependent-income-limit-2026-2027">부양가족 소득기준 총정리 (2026년 100만원 vs 2027년 300만원, 공포 원문 기준)</a></h2>
   <p>2026년 12월 22일 공포된 개정 소득세법(법률 제22151호) 기준으로 부양가족 기본공제 소득기준 100만원(총급여 500만원) vs 300만원(총급여 750만원) 적용 시점과 홈택스 확인법을 쉽게 정리했습니다.</p>
-  <div class="meta">
-    <time datetime="2026-12-23">2026-12-23</time>
-    <span class="tag">#부양가족소득기준</span><span class="tag">#기본공제300만원</span><span class="tag">#총급여750만원</span>
-  </div>
+  <div class="meta"><span class="tag">#부양가족소득기준</span><span class="tag">#기본공제300만원</span><span class="tag">#총급여750만원</span></div>
 </li></ul>
+<div class="empty-state" id="emptyState">조건에 맞는 글이 없습니다. 다른 검색어나 카테고리를 눌러 보세요.</div>
+
+<script>
+(function () {
+  const input = document.getElementById('searchInput');
+  const buttons = Array.from(document.querySelectorAll('.filter-btn'));
+  const cards = Array.from(document.querySelectorAll('.post-card'));
+  const countEl = document.getElementById('resultCount');
+  const emptyEl = document.getElementById('emptyState');
+  let activeCat = '전체';
+
+  function applyFilter() {
+    const q = (input.value || '').trim().toLowerCase();
+    let visible = 0;
+    cards.forEach((card) => {
+      const catOk = activeCat === '전체' || card.dataset.cat === activeCat;
+      const qOk = !q || (card.dataset.search || '').includes(q);
+      const show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible += 1;
+    });
+    countEl.textContent = '총 ' + visible + '개의 글';
+    emptyEl.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  input.addEventListener('input', applyFilter);
+  buttons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      buttons.forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeCat = btn.dataset.cat;
+      applyFilter();
+    });
+  });
+})();
+</script>
   </main>
   <footer>
     <div class="container">
       <p>© 2026 직장인 생활노트 · 본 사이트의 정보는 공개 안내 기준이며 실제 신고·신청 전 공식 기관 안내를 확인하세요.</p>
-      <p style="margin-top:8px;"><a href="about">소개</a> · <a href="privacy">개인정보처리방침</a></p>
+      <div class="footer-links">
+        <a href="about">소개</a>
+        <a href="privacy">개인정보처리방침</a>
+      </div>
     </div>
   </footer>
 </body>
