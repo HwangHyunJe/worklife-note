@@ -5,7 +5,7 @@ from pathlib import Path
 
 SITE_TITLE = os.environ.get("SITE_TITLE", "직장인 생활노트")
 SITE_DESC = os.environ.get("SITE_DESC", "헷갈리는 연말정산, 세금, 지원금, 생활 행정을 쉽게 정리합니다.")
-SITE_URL = os.environ.get("SITE_URL", "https://example.pages.dev").rstrip("/")
+SITE_URL = os.environ.get("SITE_URL", "https://worklife-note.sak11335.workers.dev").rstrip("/")
 
 ROOT = Path(__file__).parent
 POSTS_DIR = ROOT / "posts"
