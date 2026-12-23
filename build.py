@@ -6,6 +6,10 @@ from pathlib import Path
 SITE_TITLE = os.environ.get("SITE_TITLE", "직장인 생활노트")
 SITE_DESC = os.environ.get("SITE_DESC", "헷갈리는 연말정산, 세금, 지원금, 생활 행정을 쉽게 정리합니다.")
 SITE_URL = os.environ.get("SITE_URL", "https://worklife-note.sak11335.workers.dev").rstrip("/")
+NAVER_SITE_VERIFICATION = os.environ.get(
+    "NAVER_SITE_VERIFICATION",
+    "1ca8b67daca3d30874d33822190ec23620c04668",
+)
 
 ROOT = Path(__file__).parent
 POSTS_DIR = ROOT / "posts"
@@ -104,6 +108,11 @@ def md_to_html(lines):
 
 def page_shell(title: str, desc: str, body: str, rel_root: str = "", canonical: str = "") -> str:
     canon_tag = f'<link rel="canonical" href="{html.escape(canonical)}">' if canonical else ""
+    naver_verify_tag = (
+        f'<meta name="naver-site-verification" content="{html.escape(NAVER_SITE_VERIFICATION)}" />'
+        if NAVER_SITE_VERIFICATION
+        else ""
+    )
     return f"""<!doctype html>
 <html lang="ko">
 <head>
@@ -114,6 +123,7 @@ def page_shell(title: str, desc: str, body: str, rel_root: str = "", canonical: 
   <meta property="og:title" content="{html.escape(title)}">
   <meta property="og:description" content="{html.escape(desc)}">
   <meta property="og:type" content="article">
+  {naver_verify_tag}
   {canon_tag}
   <link rel="stylesheet" href="{rel_root}style.css">
 </head>
