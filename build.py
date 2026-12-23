@@ -158,7 +158,7 @@ def main():
   </div>
   {post["html"]}
 </article>"""
-        url = f"{SITE_URL}/articles/{post['slug']}.html"
+        url = f"{SITE_URL}/articles/{post['slug']}"
         out_html = page_shell(
             f"{post['title']} | {SITE_TITLE}",
             post["summary"] or SITE_DESC,
@@ -172,7 +172,7 @@ def main():
     for post in posts:
         tag_html = "".join(f'<span class="tag">#{html.escape(t)}</span>' for t in post["tags"][:3])
         items.append(f"""<li class="post-card">
-  <h2><a href="articles/{html.escape(post['slug'])}.html">{html.escape(post['title'])}</a></h2>
+  <h2><a href="articles/{html.escape(post['slug'])}">{html.escape(post['title'])}</a></h2>
   <p>{html.escape(post['summary'])}</p>
   <div class="meta">
     <time datetime="{html.escape(post['date'])}">{html.escape(post['date'])}</time>
@@ -186,7 +186,7 @@ def main():
         encoding="utf-8",
     )
 
-    urls = [f"{SITE_URL}/"] + [f"{SITE_URL}/articles/{p['slug']}.html" for p in posts]
+    urls = [f"{SITE_URL}/"] + [f"{SITE_URL}/articles/{p['slug']}" for p in posts]
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in urls:
         sitemap.append(f"  <url><loc>{html.escape(u)}</loc></url>")
