@@ -144,10 +144,7 @@ def page_shell(title: str, desc: str, body: str, rel_root: str = "", canonical: 
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="site-title" href="{home_href}">
-        <span class="brand-mark">노</span>
-        <span>{html.escape(SITE_TITLE)}</span>
-      </a>
+      <a class="site-title" href="{home_href}">{html.escape(SITE_TITLE)}</a>
       <nav class="site-nav" aria-label="주요 메뉴">
         <a href="{home_href}">글 목록</a>
         <a href="{rel_root}about">소개</a>
@@ -252,7 +249,6 @@ def main():
 </li>""")
 
     index_body = f"""<section class="hero">
-  <span class="hero-badge">공식 원문 교차 검증</span>
   <h1>복잡한 직장·생활 정보,<br>한눈에 쉽게 정리합니다.</h1>
   <p>{html.escape(SITE_DESC)}</p>
   <div class="hero-stats">
