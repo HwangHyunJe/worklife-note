@@ -10,6 +10,12 @@ NAVER_SITE_VERIFICATION = os.environ.get(
     "NAVER_SITE_VERIFICATION",
     "1ca8b67daca3d30874d33822190ec23620c04668",
 )
+CF_WEB_ANALYTICS_SNIPPET = (
+    "<!-- Cloudflare Web Analytics -->"
+    "<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' "
+    "data-cf-beacon='{\"token\": \"b16f76b2502a4a798ecdcd55bf7ad107\"}'></script>"
+    "<!-- End Cloudflare Web Analytics -->"
+)
 
 ROOT = Path(__file__).parent
 POSTS_DIR = ROOT / "posts"
@@ -164,6 +170,7 @@ def page_shell(title: str, desc: str, body: str, rel_root: str = "", canonical: 
       </div>
     </div>
   </footer>
+  {CF_WEB_ANALYTICS_SNIPPET}
 </body>
 </html>
 """
